@@ -4,7 +4,7 @@ import DashboardLayout from "../../components/DashboardLayout";
 import { LuArrowRight } from "react-icons/lu";
 import { IoIosCloseCircleOutline } from "react-icons/io";
 import moment from "moment";
-import DashboardCalendar from "../../components/DashboardCalendar";
+import DashboardCalendar from "../../components/Calendars/DashboardCalendar";
 import axiosInstance from "../../utils/axiosInstance";
 import { API_PATH } from "../../utils/apiPath";
 import {
@@ -88,7 +88,13 @@ const Dashboard = () => {
           <div className="flex items-center justify-between">
             <div className="col-span-3">
               <h2 className="text-xl md:text-2xl">
-                Good Morning! {user?.name ?? "User"}
+                Guten{" "}
+                {moment().hour() < 12
+                  ? "Morgen"
+                  : moment().hour() < 19
+                  ? "Tag"
+                  : "Abend"}{" "}
+                <span className="text-red-500">{user?.name ?? "User"}</span>
               </h2>
               <p className="text-xs md:text-[13px] text-gray-400 mt-1.5">
                 {moment().format("DD.MM.YYYY")}
