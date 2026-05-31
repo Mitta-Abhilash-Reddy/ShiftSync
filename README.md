@@ -2,26 +2,6 @@
 
 **Employee Shift Management App** is a fullstack web application designed to streamline and centralize employee scheduling. Built with a modern React frontend and an Express/MongoDB backend, the app offers a seamless interface for creating, updating, and tracking employee shifts in a collaborative environment.
 
-## Admin Pages
-
-|            Dashboard (View Mode)             |            Dashboard (Edit Mode)             |
-| :------------------------------------------: | :------------------------------------------: |
-| ![](./images/DashboardViewMode.png?raw=true) | ![](./images/DashboardEditMode.png?raw=true) |
-
-|            Create a New Shifts             |              View Statistics              |
-| :----------------------------------------: | :---------------------------------------: |
-| ![](./images/CreateNewShifts.png?raw=true) | ![](./images/ViewStatistics.png?raw=true) |
-
-|          Create a New Team Member          |         View and Edit Team Members         |
-| :----------------------------------------: | :----------------------------------------: |
-| ![](./images/CreateNewMember.png?raw=true) | ![](./images/ViewAndEditTeam.png?raw=true) |
-
-## User Pages
-
-|                Dashboard                 |              View Statistics              |
-| :--------------------------------------: | :---------------------------------------: |
-| ![](./images/UserDashboard.png?raw=true) | ![](./images/UserStatistics.png?raw=true) |
-
 ## 🚀 Features
 
 - 📅 **Drag-and-Drop Calendar Interface** powered by **ScheduleX**
@@ -53,9 +33,6 @@
 - **bcryptjs** for password hashing
 - **moment-timezone** for accurate time tracking
 
-### ERD Diagram
-
-![](/images/erd-diagram.png?raw=true)
 
 ## 📦 Installation
 
